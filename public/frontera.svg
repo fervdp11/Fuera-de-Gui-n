@@ -1,0 +1,7 @@
+<svg viewBox="0 0 720 405" xmlns="http://www.w3.org/2000/svg">
+<defs><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M0 0H36V36" fill="none" stroke="#88c3ba" stroke-opacity=".20"/></pattern><linearGradient id="o" x2="1" y2="1"><stop stop-color="#234e60"/><stop offset="1" stop-color="#131a27"/></linearGradient><path id="h" d="M0-49 42-24 42 24 0 49-42 24-42-24Z" stroke="#173438" stroke-width="3"/><g id="isle"><use href="#h"/><use href="#h" x="85"/><use href="#h" x="42" y="73"/><path d="m-23 4 22-24 21 24m64 16 21-23 22 23m-68 64 17-28 16 28" fill="none" stroke="#1b4142" stroke-width="5"/></g></defs>
+<path fill="url(#o)" d="M0 0h720v405H0z"/><path fill="url(#grid)" d="M0 0h720v405H0z"/>
+<g fill="none" stroke="#f8d59b" stroke-width="3" stroke-dasharray="6 9" opacity=".8"><path d="M95 104 285 103 470 103 628 176 449 290 256 298 97 265Z"/><path d="m310 92-17 206m165-192-9 183"/></g>
+<g><use href="#isle" x="72" y="99" fill="#9dcfdc"/><use href="#isle" x="265" y="80" fill="#f3c37e"/><use href="#isle" x="465" y="99" fill="#99bc85"/><use href="#isle" x="117" y="253" fill="#b5a5d6"/><use href="#isle" x="319" y="239" fill="#dc9080"/><use href="#isle" x="525" y="257" fill="#8bcfc3"/></g>
+<g transform="translate(621 195)" fill="#f0cb8e" stroke="#1b2931" stroke-width="3"><circle r="41"/><path fill="#994e51" d="M0-33 10-10 33 0 10 10 0 33-10 10-33 0-10-10Z"/><circle fill="#f7dfb4" r="8"/></g>
+</svg>

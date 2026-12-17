@@ -1,0 +1,15 @@
+{
+  "name": "fuera-de-guion",
+  "version": "8.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "test": "node --test",
+    "dev": "node --env-file-if-exists=.env server.js",
+    "build": "node scripts/build-worker.js"
+  }
+}
