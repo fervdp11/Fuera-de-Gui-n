@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: fuera-de-guion-v8
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm install --no-audit --no-fund
+    startCommand: npm start
+    healthCheckPath: /health
